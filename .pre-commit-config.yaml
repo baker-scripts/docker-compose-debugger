@@ -49,7 +49,8 @@ repos:
         language: system
         entry: npx tsc --noEmit
         pass_filenames: false
-        types_or: [ts, tsx]
+        always_run: true
+        stages: [pre-push]
       - id: vitest
         name: vitest
         language: system
