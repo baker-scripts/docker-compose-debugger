@@ -98,7 +98,7 @@ Accepts raw `docker-compose.yml` content, `docker compose config` output, and [`
 
 ## Development
 
-Run `pre-commit install` once per clone to install the commit and push hooks. Commit hooks run lint, format, and type checks (run `npm ci` first), matching CI. Push hooks run the tests, matching CI. Run everything with `pre-commit run --all-files --hook-stage pre-push`.
+Run `pre-commit install` once per clone to install the commit and push hooks. Commit hooks run lint and format checks, matching CI. Push hooks run the type check and tests (run `npm ci` first), matching CI. Run everything with `pre-commit run --all-files --hook-stage pre-push`.
 
 ```bash
 npm install
